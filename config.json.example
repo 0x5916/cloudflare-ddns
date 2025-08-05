@@ -1,0 +1,11 @@
+{
+    "api_key": "your api key",
+    "update_interval_minutes": 10,
+    "ddns_records": {
+        "your domain's zone id": {
+            "type": "A",
+            "name": "example.com",
+            "proxied": true
+        }
+    }
+}
